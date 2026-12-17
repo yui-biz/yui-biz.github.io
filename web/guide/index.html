@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>移動しました</title>
+<script>
+  // 旧URL https://yui-biz.github.io/web/… を https://yui-gift.github.io/web/… へ。
+  // ? 以降（顧客ID・サイズ指定など）と # 以降をそのまま引き継ぐ。
+  location.replace('https://yui-gift.github.io' + location.pathname + location.search + location.hash);
+</script>
+<link rel="canonical" id="canon" href="https://yui-gift.github.io/web/">
+<noscript><meta http-equiv="refresh" content="0; url=https://yui-gift.github.io/web/"></noscript>
+</head>
+<body>
+<p>ページは移動しました。自動で切り替わらない場合は <a id="go" href="https://yui-gift.github.io/web/">こちら</a> を開いてください。</p>
+<script>
+  var u = 'https://yui-gift.github.io' + location.pathname + location.search + location.hash;
+  document.getElementById('go').href = u; document.getElementById('canon').href = u;
+</script>
+</body>
+</html>

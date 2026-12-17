@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>ページが見つかりません</title>
+<script>
+  // /web/ 配下は yui-gift.github.io へ（上の index.html が無いパスもここで拾う）
+  if (location.pathname.indexOf('/web/') === 0) {
+    location.replace('https://yui-gift.github.io' + location.pathname + location.search + location.hash);
+  }
+</script>
+</head>
+<body><p>ページが見つかりません。</p></body>
+</html>
